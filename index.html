@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Piyush Sharma | Backend Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero" id="top">
+    <div class="progress-wrap">
+      <div id="scrollProgress" class="scroll-progress"></div>
+    </div>
+    <nav class="nav container">
+      <a href="#top" class="brand"><i class="bi bi-cpu"></i> Piyush Sharma</a>
+      <div class="nav-links">
+        <a href="#projects"><i class="bi bi-kanban"></i> Projects</a>
+        <a href="#timeline"><i class="bi bi-clock-history"></i> Timeline</a>
+        <a href="#interactive"><i class="bi bi-lightning-charge"></i> Interactive</a>
+        <a href="#contact"><i class="bi bi-envelope"></i> Contact</a>
+      </div>
+      <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle theme">
+        <i class="bi bi-moon-stars"></i> Pro Dark
+      </button>
+    </nav>
+    <section class="hero-content container">
+      <div class="hero-layout">
+        <div class="hero-main">
+          <p class="badge"><i class="bi bi-server"></i> Backend Engineer • Product Builder</p>
+          <h1>Backend Engineer for Real-World Networking Systems</h1>
+          <p class="subtitle">
+            I build production-grade backend systems with Django and PostgreSQL, focused on performance, reliability, and enterprise-scale APIs.
+          </p>
+          <div class="cta-group">
+            <a href="#projects" class="btn btn-primary"><i class="bi bi-eye"></i> View Projects</a>
+            <a href="#timeline" class="btn btn-secondary"><i class="bi bi-play-circle"></i> Career Timeline</a>
+          </div>
+          <div class="terminal-card" aria-label="Coding terminal animation">
+            <div class="terminal-head">
+              <span></span><span></span><span></span>
+              <p>piyush@backend-dev:~</p>
+            </div>
+            <div id="terminalOutput" class="terminal-output"></div>
+            <form id="terminalForm" class="terminal-input-row">
+              <label for="terminalInput" class="terminal-prompt">piyush@dev:~$</label>
+              <input id="terminalInput" class="terminal-input" type="text" autocomplete="off" spellcheck="false" />
+            </form>
+            <div class="terminal-hints">
+              <span>Try:</span>
+              <button class="hint-btn" type="button" data-cmd="help">help</button>
+              <button class="hint-btn" type="button" data-cmd="whoami">whoami</button>
+              <button class="hint-btn" type="button" data-cmd="skills">skills</button>
+              <button class="hint-btn" type="button" data-cmd="projects">projects</button>
+              <button class="hint-btn" type="button" data-cmd="clear">clear</button>
+            </div>
+          </div>
+          <div class="tech-icons">
+            <i class="devicon-python-plain colored" title="Python"></i>
+            <i class="devicon-django-plain" title="Django"></i>
+            <i class="devicon-postgresql-plain colored" title="PostgreSQL"></i>
+            <i class="devicon-angularjs-plain colored" title="Angular"></i>
+            <i class="devicon-javascript-plain colored" title="JavaScript"></i>
+            <i class="devicon-git-plain colored" title="Git"></i>
+            <i class="devicon-linux-plain" title="Linux"></i>
+          </div>
+        </div>
+        <div class="stats-grid">
+          <article class="stat-card">
+            <p class="stat-number">120+</p>
+            <p class="stat-label">Bugs Solved</p>
+          </article>
+          <article class="stat-card">
+            <p class="stat-number">45+</p>
+            <p class="stat-label">Features Delivered</p>
+          </article>
+          <article class="stat-card">
+            <p class="stat-number">2Y 2M</p>
+            <p class="stat-label">Industry Experience</p>
+          </article>
+          <article class="stat-card">
+            <p id="leetcodeOdometer" class="stat-number" data-target="400">0+</p>
+            <p class="stat-label">LeetCode Solved</p>
+            <p class="stat-sub">Level: Intermediate</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="section container featured reveal" id="projects">
+      <div class="section-head">
+        <p class="kicker">Personal Projects</p>
+        <h2><i class="bi bi-rocket-takeoff"></i> Project Work Focused on Systems</h2>
+      </div>
+      <div class="featured-grid">
+        <article class="card">
+          <h3><i class="bi bi-heart-pulse"></i> Healthcare AI Systems</h3>
+          <p>Building AI-assisted healthcare solutions with backend-heavy architecture for data handling, APIs, and system reliability.</p>
+        </article>
+        <article class="card">
+          <h3><i class="bi bi-diagram-3"></i> Building My Own Redis System</h3>
+          <p>Designing an in-memory data system to understand internals like persistence strategies, command handling, and performance tuning.</p>
+        </article>
+        <article class="card card-large">
+          <h3><i class="bi bi-robot"></i> AI Technologies I Work With</h3>
+          <ul>
+            <li>OpenCV and Python for practical computer vision workflows</li>
+            <li>LLM-based solution design for real-world use cases</li>
+            <li>Built chatbot RAG systems with retrieval + response pipelines</li>
+            <li>Worked on improving output accuracy and answer quality</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container reveal">
+      <div class="section-head">
+        <p class="kicker">Enterprise Project</p>
+        <h2><i class="bi bi-hdd-network"></i> Canvas — Networking Management System</h2>
+      </div>
+      <article class="card enterprise">
+        <p>
+          At HFCL Limited, I work on backend technologies powering Canvas. I build and optimize APIs for network switch operations,
+          including PoE port control, LLDP tracking, scheduling automation, and device performance monitoring.
+        </p>
+        <div class="pill-row">
+          <span><i class="devicon-django-plain"></i> Django</span>
+          <span><i class="bi bi-braces"></i> REST APIs</span>
+          <span><i class="devicon-postgresql-plain"></i> PostgreSQL</span>
+          <span><i class="bi bi-calendar2-check"></i> Scheduling</span>
+          <span><i class="bi bi-lightning"></i> PoE Automation</span>
+        </div>
+      </article>
+    </section>
+
+    <section class="section container reveal">
+      <div class="section-head">
+        <p class="kicker">Skill Stack</p>
+        <h2><i class="bi bi-diagram-3"></i> Technical Strengths</h2>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card"><h3><i class="bi bi-server"></i> Backend</h3><p>Django, Python, REST APIs</p></article>
+        <article class="skill-card"><h3><i class="bi bi-database-check"></i> Database</h3><p>PostgreSQL, Query Optimization, Indexing</p></article>
+        <article class="skill-card"><h3><i class="bi bi-cpu"></i> AI Stack</h3><p>OpenCV, LLMs, Chatbot RAG, Accuracy Tuning</p></article>
+        <article class="skill-card"><h3><i class="devicon-rabbitmq-original colored"></i> RabbitMQ</h3><p>Queue-based async task processing</p></article>
+        <article class="skill-card"><h3><i class="devicon-apachekafka-original"></i> Kafka</h3><p>Event streaming and pub/sub patterns</p></article>
+        <article class="skill-card"><h3><i class="bi bi-wrench-adjustable"></i> Tooling</h3><p>Git, Postman, Linux</p></article>
+      </div>
+    </section>
+
+    <section class="section container reveal">
+      <div class="section-head">
+        <p class="kicker">Engineering Mindset</p>
+        <h2><i class="bi bi-gear-wide-connected"></i> How I Build Systems</h2>
+      </div>
+      <div class="thinking-grid">
+        <article class="card"><h3>API-First Design</h3><p>Clear contracts, predictable responses, and version-safe evolution.</p></article>
+        <article class="card"><h3>Scalable Data Modeling</h3><p>Relational design with practical normalization and extensibility.</p></article>
+        <article class="card"><h3>Performance by Default</h3><p>Indexes, query plans, and measurable endpoint improvements.</p></article>
+        <article class="card"><h3>Real Deployment Focus</h3><p>Built for real operators, unstable networks, and business constraints.</p></article>
+      </div>
+    </section>
+
+    <section class="section container timeline-section reveal" id="timeline">
+      <div class="section-head">
+        <p class="kicker">Journey</p>
+        <h2><i class="bi bi-clock-history"></i> My Backend Evolution</h2>
+      </div>
+      <div class="timeline-track">
+        <div class="timeline-line">
+          <div id="timelineFill" class="timeline-fill"></div>
+        </div>
+
+        <article class="timeline-card">
+          <div class="year-tag">2020</div>
+          <h3><i class="bi bi-mortarboard"></i> 12th Class CBSE, 95.2%</h3>
+          <p>Built a strong academic foundation in science and mathematics, which shaped my analytical and systems-first thinking.</p>
+          <ul>
+            <li>Strong fundamentals in logic and structured problem solving</li>
+            <li>Discipline and consistency in performance</li>
+            <li>Early foundation for engineering mindset</li>
+          </ul>
+        </article>
+
+        <article class="timeline-card">
+          <div class="year-tag">2020-2024</div>
+          <h3><i class="bi bi-building"></i> Thapar University (B.E. Computer Engineering)</h3>
+          <p>Developed strong CS and backend foundations with practical implementation focus.</p>
+          <ul>
+            <li>Learned data structures, algorithms, database design</li>
+            <li>Built backend-first projects and API workflows</li>
+            <li>Improved debugging and production-style thinking</li>
+          </ul>
+        </article>
+
+        <article class="timeline-card">
+          <div class="year-tag">2023</div>
+          <h3><i class="bi bi-briefcase"></i> Interned at Samsung (PRISM)</h3>
+          <p>Worked on an AI project, Recreation of Mobile Screenshot, during internship period.</p>
+          <ul>
+            <li>Hands-on AI implementation experience</li>
+            <li>Focused on model behavior and output quality</li>
+            <li>Improved practical problem-solving in applied AI</li>
+          </ul>
+        </article>
+
+        <article class="timeline-card">
+          <div class="year-tag">2024 onwards</div>
+          <h3><i class="bi bi-hdd-network"></i> Full-Time at HFCL Limited (Backend Developer)</h3>
+          <p>Working on Canvas networking management backend with enterprise API development and optimization.</p>
+          <ul>
+            <li>Built and optimized backend APIs for network operations</li>
+            <li>Worked on PoE control, LLDP handling, and scheduling</li>
+            <li>Improved telemetry pipelines and production reliability</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container interactive reveal" id="interactive">
+      <div class="section-head">
+        <p class="kicker">Interactive Showcase</p>
+        <h2><i class="bi bi-activity"></i> Backend Simulators, Flows, and Charts</h2>
+      </div>
+
+      <div class="interactive-grid">
+        <article class="card">
+          <h3><i class="bi bi-search-heart"></i> API Search Simulator</h3>
+          <p>Type a query and get mock search results in API response format.</p>
+          <div class="control-row">
+            <input id="medicineInput" type="text" placeholder="e.g., LLDP Device" />
+            <button id="searchBtn" class="btn btn-primary" type="button"><i class="bi bi-search"></i> Search</button>
+          </div>
+          <pre id="searchOutput" class="output"></pre>
+        </article>
+
+        <article class="card">
+          <h3><i class="bi bi-toggles2"></i> Backend Simulator</h3>
+          <p>Simulate PoE switch actions and inspect API-style responses.</p>
+          <div class="btn-row">
+            <button class="btn btn-secondary sim-btn" data-action="enable" type="button"><i class="bi bi-toggle-on"></i> Enable Port</button>
+            <button class="btn btn-secondary sim-btn" data-action="disable" type="button"><i class="bi bi-toggle-off"></i> Disable Port</button>
+          </div>
+          <pre id="simOutput" class="output"></pre>
+        </article>
+
+        <article class="card card-large">
+          <h3><i class="bi bi-bezier2"></i> System Flow Diagram</h3>
+          <p>Visual pipeline for request handling from user to optimized response.</p>
+          <div id="flowDiagram" class="flow">
+            <span data-step="1"><i class="bi bi-person"></i> User Request</span>
+            <i class="bi bi-arrow-right"></i>
+            <span data-step="2"><i class="bi bi-diagram-2"></i> API Layer</span>
+            <i class="bi bi-arrow-right"></i>
+            <span data-step="3"><i class="bi bi-database"></i> PostgreSQL Query</span>
+            <i class="bi bi-arrow-right"></i>
+            <span data-step="4"><i class="bi bi-lightning-charge"></i> Optimized Response</span>
+          </div>
+          <button id="runFlow" class="btn btn-secondary" type="button"><i class="bi bi-play"></i> Run Flow Animation</button>
+        </article>
+
+        <article class="card">
+          <h3><i class="bi bi-speedometer2"></i> Performance Chart</h3>
+          <p>Before/after endpoint latency optimization snapshot.</p>
+          <div class="chart-wrap"><canvas id="perfChart"></canvas></div>
+          <button id="togglePerf" class="btn btn-secondary" type="button"><i class="bi bi-arrow-repeat"></i> Randomize Demo</button>
+        </article>
+
+        <article class="card">
+          <h3><i class="bi bi-graph-up-arrow"></i> API Load Trend</h3>
+          <p>Mock requests handled over time during peak pharmacy hours.</p>
+          <div class="chart-wrap"><canvas id="trafficChart"></canvas></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="section container contact" id="contact">
+    <h2><i class="bi bi-send-check"></i> Open to Backend Opportunities</h2>
+    <p><i class="bi bi-envelope"></i> Email: <a href="mailto:piyush56.ps17@gmail.com">piyush56.ps17@gmail.com</a></p>
+    <p><i class="bi bi-linkedin"></i> LinkedIn: <a href="https://www.linkedin.com/in/piyush56p" aria-label="LinkedIn profile link">linkedin.com/in/piyush56p</a></p>
+    <p><i class="bi bi-github"></i> GitHub: <a href="https://www.github.com/piyush56p" aria-label="GitHub profile link">github.com/piyush56p</a></p>
+    <a href="#top" class="back-top">Back to top ↑</a>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
